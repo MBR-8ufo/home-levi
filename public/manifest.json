@@ -1,0 +1,20 @@
+{
+  "name": "ניהול הבית של משפחת לוי",
+  "short_name": "בית לוי",
+  "description": "אפליקציה ביתית פרטית לניהול משימות, ארונות ופריטים",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FDF8F3",
+  "theme_color": "#E76F51",
+  "orientation": "portrait",
+  "lang": "he",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
